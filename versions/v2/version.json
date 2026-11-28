@@ -1,0 +1,7 @@
+{
+  "name": "v2",
+  "title": "增强解析器 v2",
+  "description": "兼容三字段，另支持可选第 4 字段湿度；温度两位小数，输出带 unit 字段。",
+  "entry": "parser.py",
+  "purpose": "production"
+}

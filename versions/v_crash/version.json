@@ -1,0 +1,7 @@
+{
+  "name": "v_crash",
+  "title": "故障注入：处理首行后崩溃",
+  "description": "报 ready 并处理第一行，随后以非零码退出。用于验证运行期崩溃不会让网关挂死，且仍可通过换版恢复。",
+  "entry": "parser.py",
+  "purpose": "test-only"
+}

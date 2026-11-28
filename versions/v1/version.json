@@ -1,0 +1,7 @@
+{
+  "name": "v1",
+  "title": "基线解析器 v1",
+  "description": "解析 `<sensor> <timestamp> <temp_c>` 三字段，温度保留一位小数。",
+  "entry": "parser.py",
+  "purpose": "production"
+}

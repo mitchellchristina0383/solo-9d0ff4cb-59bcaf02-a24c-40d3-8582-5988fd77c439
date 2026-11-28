@@ -1,0 +1,7 @@
+{
+  "name": "v_stuck",
+  "title": "故障注入：卡死解析器",
+  "description": "上报 ready 后读到第一行就永久阻塞，且忽略 SIGTERM。用于验证旧进程卡住时换版仍能完成交接。",
+  "entry": "parser.py",
+  "purpose": "test-only"
+}
